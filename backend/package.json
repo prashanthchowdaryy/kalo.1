@@ -1,0 +1,22 @@
+{
+  "name": "kalo-backend",
+  "version": "1.0.0",
+  "description": "KALO Part 2 backend — REST API, SQLite persistence, analytics",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/db/seed.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "uuid": "^9.0.1"
+  }
+}
